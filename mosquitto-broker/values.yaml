@@ -1,0 +1,21 @@
+replicaCount: 1
+
+image:
+  repository: eclipse-mosquitto
+  tag: "2.0.22"
+  pullPolicy: IfNotPresent
+
+service:
+  type: NodePort
+  port: 5293 # Service port inside cluster
+  targetPort: 1883 # Mosquitto listener
+  nodePort: 5293 # NodePort on the node (requires nodePort range to include 5293)
+
+resources: {}
+
+nodeSelector: {}
+tolerations: []
+affinity: {}
+
+nameOverride: ""
+fullnameOverride: ""

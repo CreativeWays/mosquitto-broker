@@ -1,0 +1,6 @@
+apiVersion: v2
+name: mosquitto
+description: Simple Eclipse Mosquitto MQTT broker with NodePort 5293
+type: application
+version: 0.1.0
+appVersion: "0.1.0"
