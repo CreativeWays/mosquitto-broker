@@ -1,0 +1,14 @@
+apiVersion: v1
+entries:
+  mosquitto:
+  - apiVersion: v2
+    appVersion: 0.1.0
+    created: "2025-11-24T20:50:22.897367606Z"
+    description: Simple Eclipse Mosquitto MQTT broker with NodePort 5293
+    digest: 14192abe3d62fbea700e8b4d90fa5942a129c18d74b5541d78d67f7d87e41173
+    name: mosquitto
+    type: application
+    urls:
+    - https://CreativeWays.github.io/mosquitto-broker/mosquitto-0.1.0.tgz
+    version: 0.1.0
+generated: "2025-11-24T20:50:22.896691781Z"
